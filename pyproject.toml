@@ -1,9 +1,9 @@
 [project]
-name = "ckan-mcp-server"
+name = "iflow-mcp_ondics-ckan-mcp-server"
 version = "0.0.1"
 description = "A Model Context Protocol (MCP) server for the CKAN API that enables browsing and managing CKAN data portals through MCP-compatible clients."
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 authors = [
     { name="Ondics GmbH", email="info@ondics.de" },
 ]
@@ -16,17 +16,12 @@ dependencies = [
     "uv>=0.8.9",
     "certifi==2025.8.3",
 ]
+[project.scripts]
+ckan-mcp-server = "mcp_ckan_server:main"
 
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
-dependencies = [
-    "ckanapi",
-]
-classifiers = [
-    "Programming Language :: Python :: 3",
-    "Operating System :: OS Independent",
-]
 
 [project.urls]
 Homepage = "https://github.com/ondics/ckan-mcp-server"

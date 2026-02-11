@@ -1,0 +1,2 @@
+[console_scripts]
+ckan-mcp-server = mcp_ckan_server:main
